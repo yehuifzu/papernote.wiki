@@ -44,6 +44,7 @@ print "*" * 23
 
 sess.close()
 ```
+
 ![tile_Result](https://github.com/yehuifzu/papernote/blob/master/pictures/tf_tile.png)
 
 ### 常用
