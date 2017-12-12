@@ -1,5 +1,5 @@
 ### outer product
-* [How does tensorflow batch_matmul work?](https://stackoverflow.com/questions/34183343/how-does-tensorflow-batch-matmul-work)
+* [tf1.1:How does tensorflow batch_matmul work?](https://stackoverflow.com/questions/34183343/how-does-tensorflow-batch-matmul-work)
 ```
 import tensorflow as tf
 batch_size, n, m, k = 10, 3, 5, 2
@@ -7,7 +7,7 @@ A = tf.Variable(tf.random_normal(shape=(batch_size, n, m)))
 B = tf.Variable(tf.random_normal(shape=(batch_size, m, k)))
 tf.matmul(A, B)`
 ```
-* [tensorflow-batch-outer-product](https://stackoverflow.com/questions/35213787/tensorflow-batch-outer-product)
+* [tf0.12:tensorflow-batch-outer-product](https://stackoverflow.com/questions/35213787/tensorflow-batch-outer-product)
 ```
 print x.get_shape()  # ==> [U, N]
 print y.get_shape()  # ==> [N, V]
