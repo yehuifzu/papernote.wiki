@@ -26,7 +26,9 @@
 
 ### semantic
 * [如何判断两段文本说的是「同一件事情」？](https://www.zhihu.com/question/56751077)
- - Attentive Pooling Networks
- - 全连接层和CNN层用的是共享权重（Siamese 结构），而这个P+T是指pooling和tanh层是Q和A分开的
- - word embedings + CNN + max pooling + cosine similarity
+```
+Attentive Pooling Networks
+全连接层和CNN层用的是共享权重（Siamese 结构），而这个P+T是指pooling和tanh层是Q和A分开的
+word embedings + CNN + max pooling + cosine similarity
+```
 * [深度学习解决NLP问题：语义相似度计算——DSSM](http://blog.csdn.net/u013074302/article/details/76422551)
