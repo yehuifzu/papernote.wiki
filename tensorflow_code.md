@@ -16,3 +16,69 @@ print y_as_matrix_batch.get_shape()  # ==> [N, 1, V]
 result = tf.batch_matmul(x_transposed_as_matrix_batch, y_as_matrix_batch)
 print result.get_shape()  # ==> [N, U, V]
 ```
+
+### tf.tile 复制数据到某一个维度
+```
+import tensorflow as tf
+import numpy as np
+sess	=	tf.InteractiveSession()	
+x = tf.constant(［11,12,13],
+                                 [21,22,23］)
+t = tf.convert_to_tensor(x)
+y = tf.constant(［[11,12,13],[21,22,23］,
+                                ［31,32,33],[41,42,43］])
+z = tf.convert_to_tensor(y)
+
+print "t tensor", "*" * 16
+print t.eval()
+print "tile","*" * 10
+#tile第二个参数分别指定各个维度扩展几倍
+#tensor有几个维度，那么第二参数
+print tf.tile(t, [2, 3]).eval()
+print "*" * 23
+print "z tensor", "*" * 16
+print z.eval()
+print "tile","*" * 10
+print tf.tile(z, [2, 3, 4]).eval()
+print "*" * 23
+
+sess.close()
+```
+
+
+### 常用
+- tf.scalar_mul
+- tf.sparse_add
+- append与extend
+- tf.accumulate_n
+- with tf.variable_scope("a", reuse=True):
+- tf.shape(output)[0]
+- int(output.get_shape()[2])
+- tf.range
+- tf.gather
+- tf.sqrt(tf.reduce_sum(tf.square(query_vector), 1, True))
+- tf.reduce_sum(tensor, 1, True)
+- tf.reduce_min
+- tf.reduce_max
+- tf.multiply(query_vector, ad_vector)
+- tf.truediv(prod, norm_prod)
+- tf.get_variable
+- tf.matmul
+- for i in range(len(input_dimensions)):
+- tf.convert_to_tensor
+ - 用法：convert_to_tensor( value, dtype=None, name=None, preferred_dtype=None )
+ - 链接：[https://www.tensorflow.org/api_docs/python/tf/convert_to_tensor](https://www.tensorflow.org/api_docs/python/tf/convert_to_tensor)
+
+### 初始化
+- tf.constant_initializer
+- tf.truncated_normal_initializer(dtype=dtype, stddev=stddev)
+
+### 激活函数
+- tf.nn.elu
+- tf.nn.relu
+- tf.nn.tanh
+
+### 损失函数
+- tf.nn.sigmoid_cross_entropy_with_logits
+- reg_losses = tf.get_collection(tf.GraphKeys.REGULARIZATION_LOSSES)
+- tf.contrib.metrics.streaming_auc
