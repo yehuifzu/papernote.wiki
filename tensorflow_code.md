@@ -7,7 +7,7 @@ A = tf.Variable(tf.random_normal(shape=(batch_size, n, m)))
 B = tf.Variable(tf.random_normal(shape=(batch_size, m, k)))
 tf.matmul(A, B)`
 ```
-* [链接](https://stackoverflow.com/questions/35213787/tensorflow-batch-outer-product)
+* [tensorflow-batch-outer-product](https://stackoverflow.com/questions/35213787/tensorflow-batch-outer-product)
 ```
 print x.get_shape()  # ==> [U, N]
 print y.get_shape()  # ==> [N, V]
