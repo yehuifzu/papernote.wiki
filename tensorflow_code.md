@@ -44,7 +44,7 @@ print "*" * 23
 
 sess.close()
 ```
-![image.png](https://github.com/yehuifzu/papernote/blob/master/pictures/tf_tile.png)
+![tile_Result](https://github.com/yehuifzu/papernote/blob/master/pictures/tf_tile.png)
 
 ### 常用
 - tf.scalar_mul
