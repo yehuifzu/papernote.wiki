@@ -23,3 +23,7 @@
 ### math
 * [为什么KL-divergence 可以用来衡量两个概率分布的不相似性？](http://blog.csdn.net/zhaoyawei09/article/details/52434405)
 * [K-L散度（相对熵）总结](http://blog.csdn.net/code_caq/article/details/71150855)
+
+### semantic
+* [如何判断两段文本说的是「同一件事情」？](https://www.zhihu.com/question/56751077)
+* [深度学习解决NLP问题：语义相似度计算——DSSM](http://blog.csdn.net/u013074302/article/details/76422551)
