@@ -11,7 +11,14 @@
 ## 磁盘
 - du -h
 - df -k
+
+## hadoop
+- hadoop fs -ls
+- hadoop fs -cat
+- hadoop fs -mkdir
+- hadoop fs -rm -r
 - hadoop fs -df -h
+- hadoop fs -du -h 
 
 ## vim编辑器
 - vi编辑器Ctrl+v然后Ctrl+a就可以通过键盘输入'\001'
