@@ -19,6 +19,7 @@
 - hadoop fs -rm -r
 - hadoop fs -df -h
 - hadoop fs -du -h 
+- hadoop fs -cp
 
 ## vim编辑器
 - vi编辑器Ctrl+v然后Ctrl+a就可以通过键盘输入'\001'
