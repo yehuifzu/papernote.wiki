@@ -102,7 +102,7 @@ def parametric_relu(_x):
   neg = alphas * (_x - abs(_x)) * 0.5
   return pos + neg
 ```
-- prelu
+- [prelu](http://blog.csdn.net/meanme/article/details/48788259)
 > PReLU只增加了极少量的参数，也就意味着网络的计算量以及过拟合的危险性都只增加了一点点。特别的，当不同channels使用相同的ai时，参数就更少了。<br>
 > BP更新ai时，采用的是带动量的更新方式,[文中](http://blog.csdn.net/shuzfan/article/details/51345832)的两个系数分别是动量和学习率。 需要特别注意的是：更新ai时不施加权重衰减(L2正则化)，因为这会把ai很大程度上push到0。事实上，即使不加正则化，试验中ai也很少有超过1的。
 ```
