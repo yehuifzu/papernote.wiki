@@ -38,3 +38,4 @@ word embedings + CNN + max pooling + cosine similarity
 * [Visualizing large-scale and high-dimensional data](http://www.jianshu.com/p/9b38f1d5bc64)
 * [sne-to-tsne-to-largevis](http://bindog.github.io/blog/2016/06/04/from-sne-to-tsne-to-largevis/)
 * [LargeVis论文](https://arxiv.org/pdf/1602.00370.pdf)
+* [在tensorflow内部可视化权重和权重的残差](http://www.binbincao.com/2017/04/24/tensorboard-for-mxnet/)
