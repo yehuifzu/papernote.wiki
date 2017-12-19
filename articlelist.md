@@ -33,3 +33,8 @@ Attentive Pooling Networks
 word embedings + CNN + max pooling + cosine similarity
 ```
 * [深度学习解决NLP问题：语义相似度计算——DSSM](http://blog.csdn.net/u013074302/article/details/76422551)
+
+### 可视化
+* [Visualizing large-scale and high-dimensional data](http://www.jianshu.com/p/9b38f1d5bc64)
+* [sne-to-tsne-to-largevis](http://bindog.github.io/blog/2016/06/04/from-sne-to-tsne-to-largevis/)
+* [LargeVis论文](https://arxiv.org/pdf/1602.00370.pdf)
