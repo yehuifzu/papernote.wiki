@@ -7,6 +7,7 @@
 * [26种神经网络激活函数可视化](https://www.jiqizhixin.com/articles/2017-10-10-3)
 * [谷歌大脑提出新型激活函数Swish惹争议：可直接替换并优于ReLU？（附机器之心测试）](https://www.jiqizhixin.com/articles/2017-10-21-4)
 * [PReLU 和 LReLU](http://blog.csdn.net/shuzfan/article/details/51345832)，[arxiv](https://arxiv.org/pdf/1502.01852.pdf)
+* [深度学习补充和总结](https://www.cnblogs.com/taojake-ML/p/6382930.html)
 
 ### 调参
 * [深度学习调参有哪些技巧？](https://www.zhihu.com/question/25097993/answer/153674495)
