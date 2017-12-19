@@ -113,12 +113,13 @@ def parametric_relu(_x):
 > BP更新ai时，采用的是带动量的更新方式,[文中](http://blog.csdn.net/shuzfan/article/details/51345832)的两个系数分别是动量和学习率。 需要特别注意的是：更新ai时不施加权重衰减(L2正则化)，因为这会把ai很大程度上push到0。事实上，即使不加正则化，试验中ai也很少有超过1的。
 ```
 def parametric_relu(_x):
-  alphas = tf.get_variable('alpha', _x.get_shape()[-1],
-                       initializer=tf.constant_initializer(0.25),
-                        dtype=tf.float32)
+  alphas = tf.get_variable("alpha",_x.get_shape()[-1],initializer=get_initializer(init_val=0.25, dtype=tf.float32))
   pos = tf.nn.relu(_x)
   neg = alphas * (_x - abs(_x)) * 0.5
   return pos + neg
+```
+```
+scope_optimizer
 ```
 
 ### 损失函数
