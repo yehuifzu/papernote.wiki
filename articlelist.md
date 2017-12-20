@@ -1,6 +1,9 @@
-### momentum
+### 优化器
 * [【梯度下降法】二：冲量（momentum）的原理与Python实现](http://www.jianshu.com/p/58b3fe300ecb)
 * [路遥知马力——Momentum](https://zhuanlan.zhihu.com/p/21486826)
+* [优化器可视化](http://blog.csdn.net/csyanbin/article/details/53460627)
+* [神经网络更新参数的几种方法](http://luchi007.iteye.com/blog/2290302)
+* [各种优化方法总结比较（sgd/momentum/Nesterov/adagrad/adadelta）](http://blog.csdn.net/luo123n/article/details/48239963)
 
 ### 激活函数
 * [一文概览深度学习中的激活函数](https://www.jiqizhixin.com/articles/2017-11-02-26)
