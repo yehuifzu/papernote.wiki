@@ -23,7 +23,6 @@ make install
 ## 检查
 ```
 ll /lib64/libc.so.6 
-lrwxrwxrwx 1 root root 14 Jul 21 15:16 /lib64/libc.so.6 -> libc-2.10.1.so
 ```
 
 ## [异常](http://www.codeweblog.com/glibc%E7%9A%84%E5%AE%89%E8%A3%85%E7%BC%96%E8%AF%91-%E5%AE%8C%E6%95%B4%E5%A4%84%E7%90%86%E9%97%AE%E9%A2%98%E7%89%88/)
