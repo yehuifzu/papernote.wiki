@@ -110,7 +110,9 @@ def parametric_relu(_x):
 > PReLU是LReLU的改进，可以自适应地从数据中学习参数。PReLU具有收敛速度快、错误率低的特点。PReLU可以用于反向传播的训练，可以与其他层同时优化。<br>
 > 提高了零值附近的模型拟合能力，但增加了一点额外的计算量和过拟合的风险<br>
 > PReLU只增加了极少量的参数，也就意味着网络的计算量以及过拟合的危险性都只增加了一点点。特别的，当不同channels使用相同的ai时，参数就更少了。<br>
-> BP更新ai时，采用的是带动量的更新方式,[文中](http://blog.csdn.net/shuzfan/article/details/51345832)的两个系数分别是动量和学习率。 需要特别注意的是：更新ai时不施加权重衰减(L2正则化)，因为这会把ai很大程度上push到0。事实上，即使不加正则化，试验中ai也很少有超过1的。
+> BP更新ai时，采用的是带动量的更新方式,[文中](http://blog.csdn.net/shuzfan/article/details/51345832)的两个系数分别是动量和学习率。 需要特别注意的是：更新ai时不施加权重衰减(L2正则化)，因为这会把ai很大程度上push到0。事实上，即使不加正则化，试验中ai也很少有超过1的。<br>
+> 1）第一层的a值比较大（0.681、0.596），说明在第一层正、负值基本上都能激活非线性单元。<br>
+> 2）更深的层上的a值更小，说明PReLU变得更加“非线性”了。也就是说，在最初的层上，模型倾向于保留更多信息，而在更深的层中，模型倾向于将特征变得更加具有可分辨性。正如VGGnet强调的模型深度的重要性。
 ```
 def parametric_relu(_x):
   alphas = tf.get_variable("alpha",_x.get_shape()[-1],initializer=get_initializer(init_val=0.25, dtype=tf.float32))
